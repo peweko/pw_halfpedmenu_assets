@@ -17,6 +17,8 @@ Ready-made body skins and head slots for **pw_halfpedmenu**.
 
 ## Add a head
 
+**The head must be rigged to the freemode skeleton** (the bones of `mp_m_freemode_01.yft` or `mp_f_freemode_01.yft`). Heads with custom skeleton bones do not work: only the head model is replaced, the ped keeps its own `.yft`.
+
 1. Drop the model (`.ydd`) and the texture (`.ytd`) into `stream/[male_head]` or `stream/[female_head]`.
 2. Rename both with the next free number and do not skip numbers. Replace the example in `000`, or start at `001`.
 
