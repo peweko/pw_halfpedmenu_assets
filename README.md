@@ -2,6 +2,9 @@
 
 Ready-made body skins and head slots for **pw_halfpedmenu**.
 
+- Download: https://github.com/peweko/pw_halfpedmenu_assets
+- Full guide: https://docs.pewestudios.com
+
 - `stream/[skins]`: body skins for men and women, matched to the 12 skin tones of the menu. Do not edit them.
 - `stream/[male]` and `stream/[female]`: put your heads here. Up to 128 heads per gender, no ymt or meta editing. Slot `000` holds an example head for each gender (skin tone 7).
 - An example hair for each gender (`hair_000`, several colours), to use as `hair` of a head.
@@ -10,7 +13,7 @@ Made for game build 3258 (`sv_enforceGameBuild 3258`). A higher build still work
 
 ## Install
 
-1. **Code > Download ZIP**, extract it and rename the folder to `pw_halfpedmenu_assets`.
+1. On the [GitHub page](https://github.com/peweko/pw_halfpedmenu_assets) click **Code > Download ZIP**, extract it and rename the folder to `pw_halfpedmenu_assets`.
 2. Put it in `resources` and add to `server.cfg`:
    ```cfg
    ensure pw_halfpedmenu
